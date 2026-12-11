@@ -1,0 +1,9 @@
+{
+  "name": "smart-aira-ai",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "keep_vars": true,
+  "assets": { "directory": "./public" },
+  "kv_namespaces": [{ "binding": "ADMIN_KV", "id": "9fc4fd73fbac4e9fa6f02e2a018d6ffb" }]
+}
